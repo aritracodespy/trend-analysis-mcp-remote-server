@@ -1,0 +1,11 @@
+[project]
+name = "remote-trend-analysis-mcp-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.14.3",
+    "tradingview-ta>=3.3.0",
+    "yfinance>=1.0",
+]
